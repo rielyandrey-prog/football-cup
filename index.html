@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ฟุตบอลโลก 2026 | มหกรรมระดับโลกที่คุณไม่ควรพลาด</title>
+  <!-- Google Fonts: Modern, clean, professional -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #FFFFFF;
+      color: #111827;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    /* Premium Brand Palette: World Cup 2026 inspired */
+    :root {
+      --brand-deep: #0A1C2E;
+      --brand-primary: #1A5F7A;
+      --brand-secondary: #E31E24;
+      --brand-accent: #F4C542;
+      --brand-gold: #D4AF37;
+      --brand-soft-bg: #F8F9FC;
+      --text-dark: #0A2540;
+      --text-muted: #2C4C6E;
+      --white: #ffffff;
+      --shadow-sm: 0 8px 20px rgba(0, 0, 0, 0.02), 0 2px 6px rgba(0, 0, 0, 0.03);
+      --shadow-md: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+      --radius-xl: 2rem;
+      --radius-card: 1.75rem;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* HEADER - one line brand bar */
+    .header {
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(4px);
+      border-bottom: 1px solid rgba(227, 30, 36, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      width: 100%;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: nowrap;
+      padding: 14px 0;
+      gap: 24px;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .logo-icon {
+      font-size: 1.8rem;
+      background: linear-gradient(135deg, #1A5F7A, #E31E24, #F4C542);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .logo-text {
+      font-weight: 800;
+      font-size: 1.5rem;
+      letter-spacing: -0.02em;
+      color: var(--brand-deep);
+    }
+
+    .badge-year {
+      background: linear-gradient(95deg, #E31E2420, #F4C54220);
+      border: 1px solid #E31E2460;
+      color: #1A5F7A;
+      font-weight: 700;
+      font-size: 0.7rem;
+      padding: 4px 12px;
+      border-radius: 60px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: var(--text-dark);
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--brand-secondary);
+    }
+
+    .btn-outline-nav {
+      background: transparent;
+      border: 1.5px solid var(--brand-secondary);
+      padding: 7px 20px;
+      border-radius: 40px;
+      font-weight: 600;
+      color: var(--brand-primary);
+    }
+
+    .btn-outline-nav:hover {
+      background: var(--brand-secondary);
+      color: white;
+    }
+
+    /* Hero Section - FIRST LINK inside */
+    .hero {
+      background: linear-gradient(105deg, #F8F9FC 0%, #FFFFFF 100%);
+      padding: 80px 0 90px 0;
+      width: 100%;
+    }
+
+    .hero-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 56px;
+      justify-content: space-between;
+    }
+
+    .hero-content {
+      flex: 1.2;
+    }
+
+    .hero-badge {
+      background: linear-gradient(110deg, #E31E2410, #F4C54210);
+      color: #1A5F7A;
+      font-weight: 700;
+      padding: 6px 18px;
+      border-radius: 40px;
+      display: inline-block;
+      margin-bottom: 24px;
+    }
+
+    .hero-content h1 {
+      font-size: 3.3rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      background: linear-gradient(to right, #0A1C2E, #1A5F7A, #E31E24, #F4C542);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .hero-desc {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      max-width: 90%;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      margin: 32px 0 28px;
+    }
+
+    .stat-item h3 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: var(--brand-primary);
+    }
+
+    .link-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(95deg, #E31E24, #B71C1C);
+      color: white;
+      padding: 14px 34px;
+      border-radius: 60px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.25s;
+      box-shadow: 0 12px 18px -10px rgba(227,30,36,0.35);
+      border: none;
+    }
+
+    .btn-primary i {
+      font-size: 1rem;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      background: linear-gradient(95deg, #C62828, #8E0000);
+      box-shadow: 0 20px 25px -12px rgba(227,30,36,0.5);
+    }
+
+    .hero-visual {
+      flex: 0.9;
+      background: radial-gradient(circle at 30% 20%, rgba(227,30,36,0.05), transparent);
+      border-radius: 48px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .hero-visual i {
+      font-size: 7rem;
+      background: linear-gradient(145deg, #1A5F7A, #F4C542);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    /* sections */
+    section {
+      padding: 80px 0;
+      width: 100%;
+    }
+
+    .section-title {
+      font-size: 2.3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: var(--brand-deep);
+    }
+
+    .section-sub {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      max-width: 720px;
+      margin-bottom: 48px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+    }
+
+    .feature-card {
+      background: var(--white);
+      border-radius: var(--radius-card);
+      padding: 32px 28px;
+      transition: all 0.25s ease;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #E5EDF5;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(227,30,36,0.3);
+    }
+
+    .feature-icon {
+      font-size: 2.5rem;
+      background: linear-gradient(135deg, #1A5F7A, #E31E24);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 24px;
+    }
+
+    /* Table Styling */
+    .table-wrapper {
+      background: white;
+      border-radius: 32px;
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #E5EDF5;
+      margin-top: 20px;
+    }
+
+    .venue-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 700px;
+    }
+
+    .venue-table th {
+      text-align: left;
+      padding: 20px 24px;
+      background: #F8FCFE;
+      font-weight: 800;
+      color: var(--brand-primary);
+    }
+
+    .venue-table td {
+      padding: 16px 24px;
+      border-top: 1px solid #EFF3F8;
+      color: #1F2A44;
+    }
+
+    .venue-table tr:hover {
+      background: #FEF8F0;
+    }
+
+    .badge-capacity {
+      background: #F4C54220;
+      color: #B45309;
+      padding: 4px 10px;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .mid-cta {
+      background: linear-gradient(115deg, #0A1C2E 0%, #1A3A4E 100%);
+      border-radius: 48px;
+      padding: 48px 40px;
+      margin: 20px 0 16px;
+      text-align: center;
+      color: white;
+    }
+
+    .mid-cta h3 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    /* Footer */
+    .footer {
+      background: #0A1822;
+      color: #CBDFED;
+      padding: 64px 0 32px;
+      margin-top: 20px;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer-brand h3 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 28px;
+      margin-top: 20px;
+    }
+
+    .social-links a {
+      color: #B8D0E8;
+      font-size: 1.6rem;
+      transition: 0.2s;
+    }
+
+    .social-links a:hover {
+      color: #F4C542;
+      transform: translateY(-3px);
+    }
+
+    .footer-copyright {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 32px;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 900px) {
+      .container { padding: 0 24px; }
+      .hero-content h1 { font-size: 2.5rem; }
+      .hero-grid { flex-direction: column; }
+      .navbar { flex-wrap: wrap; justify-content: center; }
+    }
+
+    @media (max-width: 640px) {
+      .hero-content h1 { font-size: 2rem; }
+      .link-group { flex-direction: column; align-items: stretch; }
+      .btn-primary { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER: one line brand bar -->
+<header class="header">
+  <div class="container">
+    <div class="navbar">
+      <div class="logo-area">
+        <span class="logo-icon"><i class="fas fa-futbol"></i></span>
+        <span class="logo-text">World Cup 2026</span>
+        <span class="badge-year">USA·CAN·MEX</span>
+      </div>
+      <div class="nav-links">
+        <a href="#">ภาพรวม</a>
+        <a href="#">เจ้าภาพ</a>
+        <a href="#">ตารางแข่ง</a>
+        <a href="#">ข่าวสาร</a>
+        <a href="#" class="btn-outline-nav">จองตั๋ว</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- INTRO SECTION: FIRST LINK (ฟุตบอลโลก button) -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-trophy"></i> 48 ทีม | 104 แมตช์ | 3 ชาติเจ้าภาพ
+        </div>
+        <h1>ฟุตบอลโลก 2026<br>การแข่งขันระดับโลกที่คุณไม่ควรพลาด</h1>
+        <p class="hero-desc">มหกรรมฟุตบอลที่ยิ่งใหญ่ที่สุดในประวัติศาสตร์! ครั้งแรกกับเจ้าภาพร่วม 3 ชาติ สหรัฐอเมริกา แคนาดา เม็กซิโก และทีมเข้าแข่งขัน 48 ทีมจากทั่วโลก สัมผัสตำนานใหม่ของวงการลูกหนัง</p>
+        <div class="hero-stats">
+          <div class="stat-item"><h3>48</h3><span>ทีม</span></div>
+          <div class="stat-item"><h3>104</h3><span>แมตช์</span></div>
+          <div class="stat-item"><h3>16</h3><span>เมือง</span></div>
+        </div>
+        <!-- FIRST LINK: anchor text "ฟุตบอลโลก" button to https://worldcup2026.page/ -->
+        <div class="link-group">
+          <a href="https://worldcup2026.page/" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            <i class="fas fa-globe-americas"></i> ฟุตบอลโลก
+          </a>
+          <span style="color: var(--text-muted);"><i class="fas fa-calendar-alt"></i> 11 มิ.ย. - 19 ก.ค. 2026</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <i class="fas fa-trophy"></i>
+        <p style="margin-top: 24px; font-weight: 600;">3 Nations, One Dream</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENT SECTION: รายละเอียดการแข่งขัน + เจ้าภาพ -->
+<section style="background: #FEFEFE;">
+  <div class="container">
+    <div class="card-grid">
+      <div class="feature-card"><div class="feature-icon"><i class="fas fa-calendar-week"></i></div><h3>วันที่แข่งขัน</h3><p>11 มิถุนายน - 19 กรกฎาคม 2026 รวม 39 วัน ยาวนานที่สุดในประวัติศาสตร์ฟุตบอลโลก</p></div>
+      <div class="feature-card"><div class="feature-icon"><i class="fas fa-users"></i></div><h3>48 ทีมรอบสุดท้าย</h3><p>เพิ่มโอกาสให้ประเทศเล็ก ๆ ได้สัมผัสเวทีโลก พร้อมรูปแบบใหม่ 12 กลุ่ม กลุ่มละ 4 ทีม</p></div>
+      <div class="feature-card"><div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div><h3>16 เมืองเจ้าภาพ</h3><p>ทั่วอเมริกาเหนือ ตั้งแต่แคนาดาตอนเหนือไปจนถึงเม็กซิโกซิตี สัมผัสวัฒนธรรมอันหลากหลาย</p></div>
+      <div class="feature-card"><div class="feature-icon"><i class="fas fa-chart-line"></i></div><h3>รอบแพ้คัดออก 32 ทีม</h3><p>เข้มข้นยิ่งขึ้น เริ่มตั้งแต่รอบ 32 ทีมสุดท้าย เข้มข้นไม่มีพื้นที่ผิดพลาด</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ประเทศเจ้าภาพและเมืองที่ใช้จัดการแข่งขัน + ตาราง -->
+<section style="background: #F8FCFE;">
+  <div class="container">
+    <h2 class="section-title">ประเทศเจ้าภาพและเมืองจัดการแข่งขัน</h2>
+    <p class="section-sub">16 เมืองระดับโลกทั่วสหรัฐอเมริกา แคนาดา และเม็กซิโก พร้อมต้อนรับแฟนบอลกว่า 5 ล้านคน</p>
+    <div class="table-wrapper">
+      <table class="venue-table">
+        <thead>
+          <tr><th>ประเทศเจ้าภาพ</th><th>เมืองเจ้าภาพ</th><th>ความจุสนาม (ที่นั่ง)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>นิวยอร์ก/นิวเจอร์ซีย์</td><td><span class="badge-capacity">82,500</span></td></tr>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>ดัลลัส</td><td><span class="badge-capacity">92,000</span></td></tr>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>ลอสแอนเจลิส</td><td><span class="badge-capacity">70,000</span></td></tr>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>แอตแลนตา</td><td><span class="badge-capacity">71,000</span></td></tr>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>ฮิวสตัน</td><td><span class="badge-capacity">72,000</span></td></tr>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>ซีแอตเทิล</td><td><span class="badge-capacity">69,000</span></td></tr>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>ซานฟรานซิสโก</td><td><span class="badge-capacity">68,500</span></td></tr>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>แคนซัสซิตี</td><td><span class="badge-capacity">76,000</span></td></tr>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>ไมอามี</td><td><span class="badge-capacity">65,000</span></td></tr>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>ฟิลาเดลเฟีย</td><td><span class="badge-capacity">69,000</span></td></tr>
+          <tr><td>🇺🇸 สหรัฐอเมริกา</td><td>นิวออร์ลีนส์</td><td><span class="badge-capacity">73,000</span></td></tr>
+          <tr><td>🇨🇦 แคนาดา</td><td>โทรอนโต</td><td><span class="badge-capacity">45,500</span></td></tr>
+          <tr><td>🇨🇦 แคนาดา</td><td>แวนคูเวอร์</td><td><span class="badge-capacity">54,500</span></td></tr>
+          <tr><td>🇨🇦 แคนาดา</td><td>เอ็ดมันตัน</td><td><span class="badge-capacity">56,000</span></td></tr>
+          <tr><td>🇲🇽 เม็กซิโก</td><td>เม็กซิโกซิตี</td><td><span class="badge-capacity">87,000</span></td></tr>
+          <tr><td>🇲🇽 เม็กซิโก</td><td>มอนเตร์เรย์</td><td><span class="badge-capacity">53,500</span></td></tr>
+          <tr><td>🇲🇽 เม็กซิโก</td><td>กัวดาลาฮารา</td><td><span class="badge-capacity">48,000</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top: 24px; color: var(--text-muted); font-size: 0.9rem;">* สนามในดัลลัสและเม็กซิโกซิตีมีประวัติศาสตร์การแข่งขันระดับโลก รองรับผู้ชมสูงสุด</p>
+  </div>
+</section>
+
+<!-- รูปแบบการแข่งขันที่เปลี่ยนไป + ความท้าทาย -->
+<section style="background: #FFFFFF;">
+  <div class="container">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px;">
+      <div>
+        <h2 class="section-title" style="margin-bottom: 20px;">⚽ รูปแบบการแข่งขันใหม่</h2>
+        <p>เพิ่มทีมเป็น 48 ทีม แบ่ง 12 กลุ่ม กลุ่มละ 4 ทีม ทีมอันดับ 1-2 ของแต่ละกลุ่ม + 8 ทีมอันดับสามที่ดีที่สุดผ่านเข้ารอบ 32 ทีมสุดท้าย แข่งขัน 104 แมตช์ มากกว่าทุกครั้งที่ผ่านมา</p>
+        <ul style="list-style: none; margin-top: 24px; gap: 12px; display: flex; flex-direction: column;">
+          <li><i class="fas fa-check-circle" style="color: #E31E24;"></i> โอกาสของทีมชาติหน้าใหม่สู่เวทีโลก</li>
+          <li><i class="fas fa-check-circle" style="color: #E31E24;"></i> รอบแพ้คัดออกดุเดือด 32 ทีม</li>
+          <li><i class="fas fa-check-circle" style="color: #E31E24;"></i> ทุกนัดคือศึกชิงชัยที่ยิ่งใหญ่</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="section-title" style="margin-bottom: 20px;">🌎 ความท้าทาย & โอกาส</h2>
+        <p>ระยะทางระหว่างเมืองไกลถึง 4,000 กม. แต่ระบบขนส่งที่ทันสมัยและมาตรการรักษาความปลอดภัยระดับสากลทำให้แฟนบอลปลอดภัย สัมผัสวัฒนธรรม 3 ประเทศในทริปเดียว</p>
+        <div style="background: #F4F9FE; border-radius: 28px; padding: 24px; margin-top: 20px;">
+          <i class="fas fa-plane" style="font-size: 2rem; color: #1A5F7A;"></i>
+          <p style="margin-top: 12px;">คาดการณ์เม็ดเงินหมุนเวียนกว่า 5,000 ล้านดอลลาร์สหรัฐ และแรงบันดาลใจสู่เยาวชนทั่วอเมริกาเหนือ</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ผลกระทบทางเศรษฐกิจ + สรุปสิ่งที่แฟนบอลควรเตรียมตัว -->
+<section style="background: #F8F9FC;">
+  <div class="container">
+    <div class="mid-cta">
+      <i class="fas fa-chart-line" style="font-size: 2.5rem; margin-bottom: 16px; display: inline-block;"></i>
+      <h3>เศรษฐกิจ & แรงบันดาลใจระดับโลก</h3>
+      <p>ฟุตบอลโลก 2026 จะสร้างเม็ดเงินกว่า 5,000 ล้านดอลลาร์สหรัฐ พร้อมยกระดับโครงสร้างพื้นฐานกีฬาให้กับสหรัฐฯ แคนาดา และเม็กซิโก เป็นมรดกตกทอดอีกหลายสิบปี</p>
+      <div style="margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <span style="background: rgba(255,255,255,0.2); padding: 8px 20px; border-radius: 40px;">📈 โต้งานท่องเที่ยว</span>
+        <span style="background: rgba(255,255,255,0.2); padding: 8px 20px; border-radius: 40px;">🏟️ สนามมาตรฐานโลก</span>
+        <span style="background: rgba(255,255,255,0.2); padding: 8px 20px; border-radius: 40px;">⚡ ระบบขนส่งมวลชน</span>
+      </div>
+    </div>
+    <div style="margin-top: 48px; text-align: center;">
+      <h2 class="section-title">สิ่งที่แฟนบอลควรเตรียมตัว</h2>
+      <p style="max-width: 800px; margin: 0 auto; color: var(--text-muted);">วางแผนล่วงหน้าทั้งตั๋ว ที่พัก และการเดินทาง เพราะคาดว่าจะมีแฟนบอลหลั่งไหลกว่า 5 ล้านคน ชมถ่ายทอดสดทางช่องทางหลักในประเทศไทย ไม่ว่าคุณอยู่ที่ไหน ก็เป็นส่วนหนึ่งของประวัติศาสตร์หน้าใหม่ของฟุตบอลโลก!</p>
+      <div style="margin-top: 40px;">
+        <i class="fas fa-ticket-alt" style="font-size: 3rem; color: #F4C542;"></i>
+        <p style="margin-top: 16px;"><strong>ฟุตบอลโลก 2026</strong> — มหกรรมที่คุณไม่ควรพลาดเด็ดขาด!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER with social links -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3><i class="fas fa-futbol"></i> World Cup 2026</h3>
+        <p>การแข่งขันระดับโลกที่คุณไม่ควรพลาด — USA · CANADA · MEXICO 11 มิ.ย. - 19 ก.ค. 2026</p>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 style="color: white;">ข้อมูล</h4>
+        <ul style="list-style: none; margin-top: 16px; line-height: 2;"><li><a href="#" style="color: #CBDFED; text-decoration: none;">ตารางแข่งขัน</a></li><li><a href="#" style="color: #CBDFED; text-decoration: none;">เมืองเจ้าภาพ</a></li><li><a href="#" style="color: #CBDFED; text-decoration: none;">สถิติฟุตบอลโลก</a></li></ul>
+      </div>
+      <div>
+        <h4 style="color: white;">สำหรับแฟนบอล</h4>
+        <ul style="list-style: none; margin-top: 16px; line-height: 2;"><li><a href="#" style="color: #CBDFED; text-decoration: none;">จองตั๋ว</a></li><li><a href="#" style="color: #CBDFED; text-decoration: none;">ที่พักใกล้สนาม</a></li><li><a href="#" style="color: #CBDFED; text-decoration: none;">Visa & เดินทาง</a></li></ul>
+      </div>
+      <div>
+        <h4 style="color: white;">ติดตาม</h4>
+        <ul style="list-style: none; margin-top: 16px; line-height: 2;"><li><a href="#" style="color: #CBDFED; text-decoration: none;">ข่าวสารล่าสุด</a></li><li><a href="#" style="color: #CBDFED; text-decoration: none;">FIFA Official</a></li><li><a href="#" style="color: #CBDFED; text-decoration: none;">สิทธิ์การถ่ายทอดสด</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <p>© 2026 FIFA World Cup — ฟุตบอลโลก 2026 การแข่งขันระดับโลกที่คุณไม่ควรพลาด. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
